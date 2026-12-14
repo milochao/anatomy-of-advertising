@@ -8,20 +8,38 @@ account.
 
 ```
 .
-├── index.html              ← the app
-├── portraits/              ← 30 portrait images
+├── index.html              ← Milo Chao's portfolio
+├── anatomy-of-advertising/
+│   └── index.html          ← the preserved Anatomy application
+├── portraits/              ← 36 portrait images shared from the root
 ├── functions/
+│   ├── index.js            ← preserves the aoa.milochao.com entry point
 │   └── api/
 │       └── claude.js       ← serverless proxy that holds your API key
 └── DEPLOY.md               ← you are here
 ```
 
-The HTML calls `/api/claude` instead of calling Anthropic directly. The
+The Anatomy HTML calls `/api/claude` instead of calling Anthropic directly. The
 function adds your API key server-side and enforces request caps. Your
 key never reaches the browser.
 
-> Note: rename `anatomy_of_advertising.html` to `index.html` before pushing.
-> Cloudflare Pages serves the root URL from `index.html` by default.
+## Portfolio and preserved app
+
+`milochao.com`, `www.milochao.com`, and the Pages preview hostname serve the
+portfolio at `/`. Anatomy remains available at `/anatomy-of-advertising/`.
+The existing `aoa.milochao.com` root redirects to that path on the same
+hostname, preserving query parameters. Its `/portraits/` and `/api/claude`
+URLs stay in place, including the portrait URLs used by image exports.
+
+`functions/index.js` handles the hostname-specific redirect and passes
+other hosts through to the static portfolio. Cloudflare Pages does not
+support domain-level rules in `_redirects`; see its
+[redirect documentation](https://developers.cloudflare.com/pages/configuration/redirects/).
+
+The application uses root-relative portrait and API paths. Its
+`aoa_record` browser storage key is unchanged, so records remain available
+when a visitor uses the same hostname as before. Keep the existing
+`ANTHROPIC_API_KEY`, `AOA_LIMITS` binding, and cap settings when deploying.
 
 ## Step 1 — Push to GitHub
 
@@ -88,7 +106,7 @@ the Cloudflare dashboard (**Deployments** → **Retry deployment**) or
 push any change to GitHub. The variables only take effect on a fresh
 deploy.
 
-Visit your `pages.dev` URL. Pick a pairing. The room sets, the figures
+Visit `/anatomy-of-advertising/` on your `pages.dev` URL. Pick a pairing. The room sets, the figures
 take their seats, the exchange begins. No API key gate appears.
 
 ## How the caps work

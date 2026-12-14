@@ -1,0 +1,81 @@
+{
+  "projects": [
+    {
+      "id": "anatomy-of-advertising",
+      "title": "The Anatomy of Advertising",
+      "category": "Tools",
+      "format": "Interactive experiment",
+      "description": "Put different schools of advertising in the same room. Choose two figures, set a topic, and explore where their ideas agree—and where they collide.",
+      "url": "/anatomy-of-advertising/",
+      "action": "Enter the argument",
+      "featured": true,
+      "keywords": ["advertising", "debate", "Feldwick", "strategy", "Ogilvy", "Bernbach"],
+      "portraits": [
+        {"name": "David Ogilvy", "src": "/portraits/ogilvy.png"},
+        {"name": "Bill Bernbach", "src": "/portraits/bernbach.png"}
+      ]
+    },
+    {
+      "id": "asia-aisle",
+      "title": "Asia Aisle",
+      "category": "Writing",
+      "format": "Independent publication",
+      "description": "Independent reporting and analysis on Asian brands entering America.",
+      "url": "https://www.asiaaisle.com/",
+      "action": "Read the publication",
+      "keywords": ["Asia", "China", "brands", "America", "business", "culture", "reporting"]
+    },
+    {
+      "id": "evolution-of-the-museum",
+      "title": "The Evolution of the Museum",
+      "category": "Research",
+      "format": "Visual essay",
+      "description": "Trace the changing ideas behind museums, from the 1850s to today.",
+      "url": "https://milochao.github.io/theevolutionofthemuseum/",
+      "action": "Explore the essay",
+      "keywords": ["museum", "history", "culture", "visualization", "institutions"]
+    },
+    {
+      "id": "fandom-matrix",
+      "title": "Fandom Matrix",
+      "category": "Tools",
+      "format": "Interactive diagnostic",
+      "description": "Map a fandom by its emotional tone and the ways its fans take part.",
+      "url": "https://milochao.github.io/fanfair/",
+      "action": "Explore the matrix",
+      "keywords": ["fans", "fandom", "community", "participation", "culture"]
+    },
+    {
+      "id": "storybox",
+      "title": "STORYBOX",
+      "category": "Tools",
+      "format": "Story experiment",
+      "description": "Find stories around a brand belief, then explore their structure and voice.",
+      "url": "https://milochao.github.io/storyscavenger/",
+      "action": "Explore STORYBOX",
+      "keywords": ["story", "narrative", "brand", "belief", "storytelling", "writing"]
+    },
+    {
+      "id": "reframer",
+      "title": "Reframer",
+      "category": "Tools",
+      "format": "Framing prototype",
+      "description": "Explore why a message fails to land—and find other ways to frame it.",
+      "note": "A framing prototype with simulated results.",
+      "url": "https://milochao.github.io/Reframer/",
+      "action": "Try the prototype",
+      "keywords": ["framing", "message", "communication", "strategy", "prototype"]
+    },
+    {
+      "id": "think-fu",
+      "title": "THINK-FU",
+      "category": "Tools",
+      "format": "Idea experiment",
+      "description": "Combine strategic inputs and thinking moves to generate and remix ideas.",
+      "note": "Requires your own API key.",
+      "url": "https://milochao.github.io/idea-combinator/",
+      "action": "Explore THINK-FU",
+      "keywords": ["ideas", "creativity", "strategy", "thinking", "combinations"]
+    }
+  ]
+}
