@@ -9,10 +9,42 @@
       "url": "/anatomy-of-advertising/",
       "action": "Enter the argument",
       "featured": true,
-      "keywords": ["advertising", "debate", "Feldwick", "strategy", "Ogilvy", "Bernbach"],
+      "keywords": [
+        "advertising",
+        "debate",
+        "Feldwick",
+        "strategy",
+        "Ogilvy",
+        "Bernbach"
+      ],
       "portraits": [
-        {"name": "David Ogilvy", "src": "/portraits/ogilvy.png"},
-        {"name": "Bill Bernbach", "src": "/portraits/bernbach.png"}
+        {
+          "name": "David Ogilvy",
+          "src": "/portraits/ogilvy.png"
+        },
+        {
+          "name": "Bill Bernbach",
+          "src": "/portraits/bernbach.png"
+        }
+      ]
+    },
+    {
+      "id": "human-unfortunately",
+      "title": "Human, Unfortunately",
+      "category": "Tools",
+      "format": "Illustrated friendship deck",
+      "description": "54 illustrated cards for making friends, handling awkward moments, and staying yourself. Six suits. Eight ways to play.",
+      "url": "/human-unfortunately/",
+      "action": "Draw a card",
+      "keywords": [
+        "friendship",
+        "friends",
+        "cards",
+        "game",
+        "conversation",
+        "illustration",
+        "social",
+        "human"
       ]
     },
     {
@@ -23,7 +55,15 @@
       "description": "Independent reporting and analysis on Asian brands entering America.",
       "url": "https://www.asiaaisle.com/",
       "action": "Read the publication",
-      "keywords": ["Asia", "China", "brands", "America", "business", "culture", "reporting"]
+      "keywords": [
+        "Asia",
+        "China",
+        "brands",
+        "America",
+        "business",
+        "culture",
+        "reporting"
+      ]
     },
     {
       "id": "evolution-of-the-museum",
@@ -33,7 +73,13 @@
       "description": "Trace the changing ideas behind museums, from the 1850s to today.",
       "url": "https://milochao.github.io/theevolutionofthemuseum/",
       "action": "Explore the essay",
-      "keywords": ["museum", "history", "culture", "visualization", "institutions"]
+      "keywords": [
+        "museum",
+        "history",
+        "culture",
+        "visualization",
+        "institutions"
+      ]
     },
     {
       "id": "fandom-matrix",
@@ -43,7 +89,13 @@
       "description": "Map a fandom by its emotional tone and the ways its fans take part.",
       "url": "https://milochao.github.io/fanfair/",
       "action": "Explore the matrix",
-      "keywords": ["fans", "fandom", "community", "participation", "culture"]
+      "keywords": [
+        "fans",
+        "fandom",
+        "community",
+        "participation",
+        "culture"
+      ]
     },
     {
       "id": "storybox",
@@ -53,7 +105,14 @@
       "description": "Find stories around a brand belief, then explore their structure and voice.",
       "url": "https://milochao.github.io/storyscavenger/",
       "action": "Explore STORYBOX",
-      "keywords": ["story", "narrative", "brand", "belief", "storytelling", "writing"]
+      "keywords": [
+        "story",
+        "narrative",
+        "brand",
+        "belief",
+        "storytelling",
+        "writing"
+      ]
     },
     {
       "id": "reframer",
@@ -64,7 +123,13 @@
       "note": "A framing prototype with simulated results.",
       "url": "https://milochao.github.io/Reframer/",
       "action": "Try the prototype",
-      "keywords": ["framing", "message", "communication", "strategy", "prototype"]
+      "keywords": [
+        "framing",
+        "message",
+        "communication",
+        "strategy",
+        "prototype"
+      ]
     },
     {
       "id": "think-fu",
@@ -75,7 +140,13 @@
       "note": "Requires your own API key.",
       "url": "https://milochao.github.io/idea-combinator/",
       "action": "Explore THINK-FU",
-      "keywords": ["ideas", "creativity", "strategy", "thinking", "combinations"]
+      "keywords": [
+        "ideas",
+        "creativity",
+        "strategy",
+        "thinking",
+        "combinations"
+      ]
     }
   ]
 }
